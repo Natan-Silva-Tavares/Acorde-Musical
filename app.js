@@ -1,3 +1,5 @@
+// Interacoes da loja
+
 const products = [
   {id:1,name:'Thriller — Michael Jackson',category:'Vinil',price:179.90,oldPrice:199.90,rating:'4.9',badge:'CLÁSSICO',type:'vinyl',bg:'#f0d8df',record:'#ed7890',glow:'#f077a2',tag:'VINIL • POP'},
   {id:2,name:'Utopia — Travis Scott',category:'Vinil',price:189.90,rating:'4.8',badge:'MAIS AMADO',type:'vinyl',bg:'#dce7d8',record:'#d79748',glow:'#d9ad52',tag:'VINIL • HIP-HOP'},
